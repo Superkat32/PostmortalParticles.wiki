@@ -1,6 +1,7 @@
 # Welcome to the Postmortal Particles wiki!
 ## You can find some helpful information about the Postmortal Particles config
-#### Note: for whatever reason, some of the gifs are different sizes. I have no idea why, as I recorded all of them using the exact same settings, but it is probably a result of the method I used to change them from mp4 to gif.
+#### Note:
+for whatever reason, some of the gifs are different sizes. I have no idea why, as I recorded all of them using the exact same settings, but it is probably a result of the method I used to change them from mp4 to gif.
 
 ### Modrinth
 Coming soon:tm:
